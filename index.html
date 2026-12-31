@@ -1,0 +1,214 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abdul Saboor Eye Clinic</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f1f8f9;
+  color: #263b46;
+}
+header {
+  background: linear-gradient(135deg,#087f83,#07536c);
+  color: white;
+  text-align: center;
+  padding: 35px 15px;
+}
+.logo {
+  font-size: 55px;
+}
+header h1 {
+  margin: 10px 0;
+  font-size: 27px;
+}
+header p {
+  margin: 5px;
+}
+nav {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  box-shadow: 0 2px 5px #ddd;
+}
+nav a {
+  text-decoration: none;
+  color: #087f83;
+  font-weight: bold;
+  margin: 10px;
+}
+.container {
+  max-width: 650px;
+  margin: auto;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 22px;
+  margin: 18px 0;
+  border-radius: 15px;
+  box-shadow: 0 3px 12px #0001;
+}
+h2 {
+  color: #087f83;
+}
+input, select {
+  width: 100%;
+  padding: 13px;
+  margin: 8px 0 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+button {
+  width: 100%;
+  padding: 15px;
+  border: none;
+  border-radius: 9px;
+  background: #087f83;
+  color: white;
+  font-size: 17px;
+  font-weight: bold;
+}
+.info {
+  background: #e4f5f2;
+  padding: 15px;
+  border-radius: 10px;
+  line-height: 1.8;
+}
+footer {
+  text-align: center;
+  background: #07536c;
+  color: white;
+  padding: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">👁️</div>
+<h1>Abdul Saboor Eye Clinic</h1>
+<p>Nankana Sahib, Pakistan</p>
+<p>Professional Eye Care & Online Appointments</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#appointment">Appointment</a>
+<a href="#timing">Clinic Timing</a>
+</nav>
+
+<div class="container">
+
+<section class="card" id="home">
+<h2>Welcome to Our Eye Clinic</h2>
+<p>
+We welcome you to Abdul Saboor Eye Clinic.
+Our aim is to provide professional eye care
+and make appointment booking easy for everyone.
+</p>
+<div class="info">
+<strong>Our Services</strong><br>
+• Eye Examination<br>
+• Vision Testing<br>
+• Glasses Prescription<br>
+• Cataract Consultation<br>
+• Patient Follow-up
+</div>
+</section>
+
+<section class="card" id="appointment">
+<h2>Book Your Appointment</h2>
+
+<form id="appointmentForm">
+
+<label>Patient Full Name</label>
+<input id="patientName" type="text"
+placeholder="Enter patient name" required>
+
+<label>Mobile Number</label>
+<input id="phone" type="tel"
+placeholder="03XXXXXXXXX" required>
+
+<label>Appointment Date</label>
+<input id="date" type="date" required>
+
+<label>Appointment Type</label>
+<select id="visit">
+<option>General Eye Examination</option>
+<option>Follow-up Visit</option>
+<option>Glasses Prescription</option>
+<option>Cataract Consultation</option>
+</select>
+
+<button type="submit">
+Book Appointment on WhatsApp
+</button>
+
+</form>
+</section>
+
+<section class="card" id="timing">
+<h2>Clinic Timings</h2>
+<div class="info">
+Sunday: 11:00 AM – 5:00 PM<br>
+Monday: 4:00 PM – 6:00 PM<br>
+Tuesday: Closed<br>
+Wednesday: 4:00 PM – 6:00 PM<br>
+Thursday: 4:00 PM – 6:00 PM<br>
+Friday: Closed<br>
+Saturday: 4:00 PM – 6:00 PM
+</div>
+</section>
+
+<section class="card">
+<h2>Contact Us</h2>
+<p>Abdul Saboor Eye Clinic</p>
+<p>Main Housing Colony Road, Nankana Sahib</p>
+<p>Phone: 03013163893</p>
+</section>
+
+</div>
+
+<footer>
+© 2026 Abdul Saboor Eye Clinic
+</footer>
+
+<script>
+document.getElementById("appointmentForm")
+.addEventListener("submit", function(e) {
+
+e.preventDefault();
+
+let name = document.getElementById("patientName").value;
+let phone = document.getElementById("phone").value;
+let date = document.getElementById("date").value;
+let visit = document.getElementById("visit").value;
+
+let message =
+"New Appointment Request\n" +
+"Clinic: Abdul Saboor Eye Clinic\n" +
+"Patient: " + name + "\n" +
+"Mobile: " + phone + "\n" +
+"Date: " + date + "\n" +
+"Visit: " + visit;
+
+let url = "https://wa.me/923013163893?text=" +
+encodeURIComponent(message);
+
+window.open(url, "_blank");
+
+});
+</script>
+
+</body>
+</html>
